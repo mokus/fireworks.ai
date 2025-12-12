@@ -1,0 +1,1 @@
+dart run bin/fireworks_error.dart

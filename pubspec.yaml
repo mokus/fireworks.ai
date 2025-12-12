@@ -1,0 +1,20 @@
+name: fireworks_error
+description: A minimal reproducible example of an error in fireworks.ai AST
+version: 1.0.0
+# repository: https://github.com/my_org/my_repo
+
+executables:
+  error: bin/fireworks_error.dart
+
+environment:
+  sdk: ^3.10.0
+
+# Add regular dependencies here.
+dependencies:
+  path: ^1.9.0
+  web_socket_channel: ^3.0.3
+
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

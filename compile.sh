@@ -1,0 +1,1 @@
+dart compile exe bin/fireworks_error.dart -o error
